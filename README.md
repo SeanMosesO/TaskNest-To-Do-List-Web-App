@@ -4,7 +4,7 @@ TaskNest is a small, secure to-do list web app built for the warm-up exercise br
 
 ## Live deployment
 
-**Judge URL:** [https://tasknest-gsm6wuij.manus.space](https://tasknest-gsm6wuij.manus.space)
+**Judge URL:** https://tasknest-gsm6wuij.manus.space/
 
 The production site is publicly accessible over HTTPS. It runs as a server-backed deployment with managed MySQL persistence; it is not a browser-only demo.
 
